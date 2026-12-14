@@ -184,3 +184,11 @@ audioRange.oninput = () => {
     audioSong.currentTime = timeValue
 }
 
+const audioLikesIcon = audioLikes.querySelector("i")
+
+audioLikes.addEventListener("click", () => {
+    const track = playList[audioIndex]
+    track.isfavorit = !track.isfavorit
+    audioLikesIcon.classList.toggle("liked", track.isfavorit)
+})
+
